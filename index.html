@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sun & Moon LoveChat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login-box">
+  <h2>Sun & Moon LoveChat</h2>
+  <p>Create or Enter Password</p>
+  <input type="password" id="passwordInput" placeholder="Password">
+  <button onclick="login()">Enter</button>
+</div>
+
+<div id="app" style="display:none;">
+  <header>
+    <h1>Sun ❤️ Moon</h1>
+    <select id="userSelect">
+      <option value="Sun">Sun</option>
+      <option value="Moon">Moon</option>
+    </select>
+  </header>
+
+  <div id="chat"></div>
+
+  <div id="inbox">
+    <h3>Inbox (Upload .txt files)</h3>
+    <input type="file" id="fileUpload" accept=".txt" onchange="uploadFile()">
+    <ul id="fileList"></ul>
+  </div>
+
+  <div id="inputArea">
+    <input id="msgInput" placeholder="Type a message...">
+    <button onclick="sendMsg()">Send</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
